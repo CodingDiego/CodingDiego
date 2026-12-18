@@ -2,7 +2,7 @@
 
 **Full-Stack Developer · Systems Engineering · Rosario, Argentina**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-codingdiego.dev-000000?logo=vercel&logoColor=fff)](https://codingdiego.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-codingdiego.com-000000?logo=vercel&logoColor=fff)](https://codingdiego.com)
 [![Secret Store](https://img.shields.io/badge/Building-secretstore.sh-6E56CF)](https://secretstore.sh)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-diego--valentino--palacios-0A66C2?logo=linkedin&logoColor=fff)](https://linkedin.com/in/diego-valentino-palacios)
 [![Email](https://img.shields.io/badge/Email-palaciosdiegovalentino@gmail.com-EA4335?logo=gmail&logoColor=fff)](mailto:palaciosdiegovalentino@gmail.com)
